@@ -35,7 +35,7 @@
   bs)
 
 (define-runtime-path test-dir ".")
-(define package-root (simplify-path (build-path test-dir 'up 'up)))
+(define package-root (simplify-path (build-path test-dir 'up)))
 (define readme (file->bytes (build-path package-root "README.md")))
 
 (define (check-round-trip name bs)

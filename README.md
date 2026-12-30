@@ -72,7 +72,7 @@ into position 0.
 
 ## API reference and verified development
 
-The [Scribble API reference](lzf/scribblings/lzf.scrbl) describes the public
+The [Scribble API reference](lzf-doc/scribblings/lzf.scrbl) describes the public
 contracts, deterministic encoding, buffer growth, invalid input and wire
 format. The manual's examples are evaluated while the docs are built.
 The [standalone quickstart](lzf/examples/quickstart.rkt) verifies compression,
