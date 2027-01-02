@@ -1,5 +1,7 @@
 #lang info
 
+(define name "lzf")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `lzf/` subdirectory.
 ;; `collection 'multi` is the standard declaration for this layout — omitting
